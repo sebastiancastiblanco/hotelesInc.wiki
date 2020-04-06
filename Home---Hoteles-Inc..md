@@ -1,0 +1,5 @@
+# BIENVINIDO A LA PAGINA DE BUSQUEDA Y RESERVAS DE HOTELES
+## Busqueda
+## Reservas
+## Pagos
+
